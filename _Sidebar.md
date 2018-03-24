@@ -5,8 +5,7 @@
     - [Config.yml](https://github.com/Nutty101/NPC_Destinations2/wiki/Config.yml)
   - Permissions
   - Known Issues
-  - Change Log
-    - [Change Log](https://github.com/Nutty101/NPC_Destinations2/wiki/Change-Log)
+  - [Change Log](https://github.com/Nutty101/NPC_Destinations2/wiki/Change-Log)
 
 **Command References:**
   - [Plugin Commands](https://github.com/Nutty101/NPC_Destinations2/wiki/Plugin_Commands)
