@@ -3,7 +3,7 @@
   - [Required Plugins](https://github.com/Nutty101/NPC_Destinations2/wiki/Required-Plugins)
   - Default Configurations
     - [Config.yml](https://github.com/Nutty101/NPC_Destinations2/wiki/Config.yml)
-  - Permissions
+  - [Permissions](https://github.com/Nutty101/NPC_Destinations2/wiki/permissions)
   - Known Issues
   - [Change Log](https://github.com/Nutty101/NPC_Destinations2/wiki/Change-Log)
 
