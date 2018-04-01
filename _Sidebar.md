@@ -14,7 +14,7 @@
 
 **Tutorials:**
   - [Basic NPC Tutorial](https://github.com/Nutty101/NPC_Destinations2/wiki/Tutorial_Basic)
-  - Skin Location Tutorial 
+  - [Skin Tutorial](https://github.com/Nutty101/NPC_Destinations2/wiki/Tutorial_Skins)
 
 **Worldguard Flags:**
   - [ndest-forcechunk](https://github.com/Nutty101/NPC_Destinations2/wiki/WorldGuard-Flags#ndest-forcechunk)
