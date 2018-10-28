@@ -1,5 +1,7 @@
 
-`
+
+//Example class to work events from NPC_Destinations
+
 public class DestinationsAddon {
     public String getPluginIcon() {
         return "?";
