@@ -11,7 +11,7 @@
   - [Plugin Commands](https://github.com/Nutty101/NPC_Destinations2/wiki/Plugin_Commands)
   - [NPC Commands](https://github.com/Nutty101/NPC_Destinations2/wiki/NPC_Commands)
   - [Location Commands](https://github.com/Nutty101/NPC_Destinations2/wiki/Location_Commands)
-
+  - [Language Changes](https://github.com/Nutty101/NPC_Destinations2/wiki/Language_Files)
 **Tutorials:**
   - [Basic NPC Tutorial](https://github.com/Nutty101/NPC_Destinations2/wiki/Tutorial_Basic)
   - [Skin Tutorial](https://github.com/Nutty101/NPC_Destinations2/wiki/Tutorial_Skins)
